@@ -16,7 +16,7 @@
 </template>
 
 <script setup lang="ts">
-import Timeline from '@/components/Timeline.vue';
+import Timeline from '@/components/TimelineSection.vue';
 import Education from '@/components/Education.vue';
 // Component logic here if needed
 </script>
