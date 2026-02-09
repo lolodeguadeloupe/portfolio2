@@ -7,7 +7,6 @@
       :alt="props.alt"
       class="w-full h-full object-cover"
       @error="handleImageError"
-      ref="imageRef"
     />
     <div 
       v-if="showFallback"
@@ -39,7 +38,6 @@ const props = defineProps<{
   technologies: string[]
 }>()
 
-const imageRef = ref<HTMLImageElement | null>(null)
 const showFallback = ref(false)
 
 const mainTechnologies = computed(() => {
